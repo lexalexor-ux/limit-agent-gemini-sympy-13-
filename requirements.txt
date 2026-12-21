@@ -1,2 +1,2 @@
-google-genai
-sympy
+google-genai>=1.0.0
+sympy>=1.13.0
